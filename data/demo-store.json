@@ -1,0 +1,1283 @@
+{
+  "settings": {
+    "brandName": "Aku Catering",
+    "tagline": "Lezat • Higienis • Tepat Waktu",
+    "editorialSubtitle": "The Art of Every Occasion",
+    "logoPath": "/images/logo/aku-catering-logo.jpg",
+    "whatsappNumber": "6281234567890",
+    "phoneDisplay": "+62 812-3456-7890",
+    "email": "halo@akucatering-demo.id",
+    "address": "Jl. Contoh Kemang Raya No. 88, Jakarta Selatan (Alamat Demo — Ubah di Admin)",
+    "operatingHours": "Senin – Minggu, 08.00 – 20.00 WIB",
+    "instagramHandle": "@akucatering.demo",
+    "mapsEmbedLabel": "Area Layanan Demo: Jakarta Selatan & Sekitarnya",
+    "heroHeadline": "Merangkai Rasa Hangat untuk Setiap Momen Istimewa",
+    "heroSubheadline": "Layanan catering pilihan untuk pernikahan, acara korporat, jamuan keluarga, dan kebutuhan harian — disiapkan higienis, disajikan penuh perhatian, dan diantar tepat waktu.",
+    "heroImagePath": "/images/hero/hero-banquet.jpg",
+    "aboutHeadline": "Dari Dapur yang Bersih menuju Meja Penuh Kebersamaan",
+    "aboutStory": "Aku Catering lahir dari satu keyakinan sederhana: hidangan yang enak dan tertata rapi mampu membuat setiap acara terasa lebih hangat dan berkesan. Berawal dari dapur rumahan yang mengutamakan kesegaran bahan serta kebersihan proses memasak, kami tumbuh menjadi mitra catering untuk kebutuhan pernikahan, acara kantor, syukuran keluarga, hingga makan siang harian.\n\nSetiap menu kami siapkan dengan resep yang konsisten, porsi yang jujur, dan pengemasan higienis. Tim kami juga aktif mendampingi proses konsultasi agar menu, jumlah porsi, dan jadwal pengantaran benar-benar pas dengan rencana acara Anda.\n\nCatatan demo: seluruh cerita brand, nama kontak, alamat, harga, serta area layanan di website ini adalah contoh awal dan dapat langsung disesuaikan oleh pemilik usaha melalui Dashboard Admin.",
+    "aboutVision": "Menjadi layanan catering pilihan keluarga dan perusahaan yang dikenal karena rasa konsisten, dapur higienis, dan pelayanan tepat waktu.",
+    "aboutMission": "Menggunakan bahan segar pilihan setiap hari; menjaga standar kebersihan dari dapur hingga meja tamu; serta memberikan harga dan komunikasi yang jelas tanpa biaya tersembunyi.",
+    "aboutImagePath": "/images/about/culinary-craft.jpg",
+    "ctaHeadline": "Sedang Merencanakan Acara?",
+    "ctaSubheadline": "Susun kebutuhan menu dan paket Anda melalui Inquiry Builder, lalu dapatkan konfirmasi jadwal serta penawaran resmi dari tim kami.",
+    "serviceChargePercent": 0,
+    "taxPercent": 0,
+    "deliveryFeeNote": "Biaya pengiriman belum termasuk dalam estimasi awal dan akan dikonfirmasi admin sesuai jarak serta kebutuhan armada/pramusaji.",
+    "paymentPolicy": "[Contoh Kebijakan Demo] Pemesanan dikonfirmasi setelah persetujuan penawaran resmi oleh admin dan pembayaran uang muka (DP) sesuai kesepakatan. Pelunasan dilakukan sesuai jadwal yang disepakati sebelum hari acara.",
+    "cancellationPolicy": "[Contoh Kebijakan Demo] Perubahan jumlah tamu atau penjadwalan ulang wajib dikonfirmasi kepada tim admin sebelum batas waktu produksi bahan. Ketentuan pengembalian dana mengikuti kesepakatan penawaran resmi.",
+    "privacyIntro": "Kebijakan Privasi (Draft Demo — Sesuaikan dengan Client): Data pribadi yang Anda kirimkan melalui form inquiry seperti nama, nomor telepon/WhatsApp, email, tanggal, dan lokasi acara hanya digunakan untuk menindaklanjuti konsultasi serta penyusunan penawaran catering.",
+    "termsIntro": "Syarat & Ketentuan (Draft Demo — Sesuaikan dengan Client): Seluruh pengiriman melalui website ini berstatus Inquiry (permintaan penawaran), bukan konfirmasi pemesanan otomatis. Ketersediaan tanggal dan harga final selalu dikonfirmasi secara resmi oleh admin.",
+    "showDemoBanner": true,
+    "demoBannerText": "Mode Demo Klien: Nama kontak, harga, area layanan, & testimoni adalah data contoh — seluruhnya dapat langsung diedit melalui Dashboard Admin.",
+    "trustIndicators": [
+      {
+        "id": "trust-1",
+        "label": "Layanan Acara Utama",
+        "value": "4 Layanan",
+        "isVerified": true
+      },
+      {
+        "id": "trust-2",
+        "label": "Standar Produksi Dapur",
+        "value": "Higienis",
+        "isVerified": true
+      },
+      {
+        "id": "trust-3",
+        "label": "Komitmen Operasional",
+        "value": "Tepat Waktu",
+        "isVerified": true
+      },
+      {
+        "id": "trust-4",
+        "label": "Status Demo Data",
+        "value": "Editable",
+        "isVerified": true
+      }
+    ],
+    "updatedAt": "2026-12-25T16:41:35.764Z"
+  },
+  "categories": [
+    {
+      "id": "cat-nasi-box",
+      "slug": "nasi-box-nasi-kotak",
+      "name": "Nasi Box & Nasi Kotak",
+      "description": "Pilihan nasi kotak hemat, favorit, lengkap, hingga premium untuk rapat, seminar, & syukuran.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "cat-prasmanan",
+      "slug": "menu-utama-prasmanan",
+      "name": "Menu Utama & Prasmanan",
+      "description": "Hidangan utama Nusantara & fusion untuk sajian buffet wedding, corporate, maupun family-style.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "cat-snack",
+      "slug": "snack-box-kue-tampah",
+      "name": "Snack Box & Kue Tampah",
+      "description": "Aneka kudapan tradisional dan modern untuk coffee break, rapat, maupun hantaran.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "cat-dessert",
+      "slug": "dessert-table",
+      "name": "Dessert Table",
+      "description": "Sajian penutup manis bernuansa elegan untuk resepsi dan acara spesial.",
+      "sortOrder": 5,
+      "isActive": true
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "menu-ayam-bakar",
+      "slug": "nasi-ayam-bakar-rempah",
+      "name": "Nasi Ayam Bakar Rempah",
+      "categoryId": "cat-nasi-box",
+      "description": "Ayam bakar karamel berbumbu kecap dan rempah Nusantara, tempe goreng ketumbar, lalapan segar, dan sambal terasi dapur kami.",
+      "price": 29000,
+      "priceUnit": "per_box",
+      "minimumQty": 20,
+      "availability": "available",
+      "imagePath": "/images/menu/Ayam_Bakar.png",
+      "imageAlt": "Nasi Ayam Bakar Rempah dengan lalapan dan sambal",
+      "tags": [
+        "Nusantara",
+        "Nasi Box",
+        "Favorit"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "private-family",
+        "daily"
+      ],
+      "servingNotes": "Tersedia pilihan nasi putih atau nasi uduk/liwet dengan penyesuaian.",
+      "isFeatured": true,
+      "isActive": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "menu-nasi-sate-ayam",
+      "slug": "nasi-sate-ayam-box",
+      "name": "Nasi Sate Ayam Nusantara",
+      "categoryId": "cat-nasi-box",
+      "description": "Sate ayam bakar arang bumbu kacang lembut disajikan praktis dalam box bersama nasi harum, perkedel kentang, acar timun, dan kerupuk udang.",
+      "price": 30000,
+      "priceUnit": "per_box",
+      "minimumQty": 20,
+      "availability": "available",
+      "imagePath": "/images/menu/sate-ayam-madura.jpg",
+      "imageAlt": "Nasi Sate Ayam Nusantara lengkap dengan bumbu kacang",
+      "tags": [
+        "Nasi Box",
+        "Lengkap",
+        "Favorit"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "private-family",
+        "daily"
+      ],
+      "servingNotes": "Saus kacang dikemas terpisah agar tetap segar saat disajikan.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "menu-bento-nusantara",
+      "slug": "bento-box-nusantara-harian",
+      "name": "Bento Box Nusantara",
+      "categoryId": "cat-nasi-box",
+      "description": "Paket makan siang praktis berisi nasi harum, ayam panggang madu, tumis sayuran segar, telur setengah matang bumbu, dan sambal terpisah dalam wadah bento rapi.",
+      "price": 38000,
+      "priceUnit": "per_box",
+      "minimumQty": 15,
+      "availability": "available",
+      "imagePath": "/images/menu/bento-nusantara.jpg",
+      "imageAlt": "Bento Box Nusantara higienis dengan ayam madu, sayuran, dan sambal terpisah",
+      "tags": [
+        "Daily",
+        "Rapat",
+        "Praktis"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "daily"
+      ],
+      "servingNotes": "Mendukung jadwal rotasi menu mingguan untuk kantor.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 7
+    },
+    {
+      "id": "menu-nasi-liwet",
+      "slug": "nasi-liwet-komplit-royal",
+      "name": "Nasi Liwet Komplit Royal",
+      "categoryId": "cat-prasmanan",
+      "description": "Nasi liwet santan gurih beraroma serai dan daun salam, dilengkapi ayam bakar rempah, telur pindang, tempe orek karamel, teri krispi, lalapan segar, dan sambal merah dapur kami.",
+      "price": 68000,
+      "priceUnit": "per_pax",
+      "minimumQty": 25,
+      "availability": "available",
+      "imagePath": "/images/menu/nasi-liwet-royal.jpg",
+      "imageAlt": "Nasi Liwet Komplit Royal disajikan di piring keramik hangat dengan lauk lengkap",
+      "tags": [
+        "Signature",
+        "Nusantara",
+        "Family-Style"
+      ],
+      "serviceTypes": [
+        "wedding",
+        "private-family",
+        "corporate"
+      ],
+      "servingNotes": "Dapat disajikan dalam format prasmanan maupun tampah family-style.",
+      "isFeatured": true,
+      "isActive": true,
+      "sortOrder": 11
+    },
+    {
+      "id": "menu-rendang-wagyu",
+      "slug": "rendang-wagyu-premium",
+      "name": "Rendang",
+      "categoryId": "cat-prasmanan",
+      "description": "Potongan daging sapi yang dimasak perlahan bersama santan dan rempah khas Minang hingga empuk karamel, disajikan bersama nasi putih pulen dan taburan bawang goreng.",
+      "price": 50000,
+      "priceUnit": "per_pax",
+      "minimumQty": 30,
+      "availability": "available",
+      "imagePath": "/images/menu/rendang-wagyu.jpg",
+      "imageAlt": "Rendang berwarna cokelat pekat dalam mangkuk stoneware hangat",
+      "tags": [
+        "Premium",
+        "Signature",
+        "Wedding"
+      ],
+      "serviceTypes": [
+        "wedding",
+        "private-family",
+        "corporate"
+      ],
+      "servingNotes": "Level kepedasan dapat disesuaikan saat diskusi bersama admin.",
+      "isFeatured": true,
+      "isActive": true,
+      "sortOrder": 12
+    },
+    {
+      "id": "menu-snack-artisan",
+      "slug": "snack-box-kue-tampah-artisan",
+      "name": "Kue Tampah & Snack Box Artisan",
+      "categoryId": "cat-snack",
+      "description": "Kurasi jajanan pasar pilihan dan kue modern — lemper ayam daun pisang, risoles ragout renyah, klepon pandan kelapa, serta mini fruit tartlet.",
+      "price": 28000,
+      "priceUnit": "per_box",
+      "minimumQty": 20,
+      "availability": "available",
+      "imagePath": "/images/menu/snack-box-artisan.jpg",
+      "imageAlt": "Rangkaian kue tampah artisan lemper, risoles, klepon, dan mini tart",
+      "tags": [
+        "Coffee Break",
+        "Snack Box",
+        "Heritage"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "private-family",
+        "wedding"
+      ],
+      "servingNotes": "Tersedia kemasan box individu atau tampah display editorial.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 16
+    },
+    {
+      "id": "menu-ayam-balado",
+      "slug": "nasi-ayam-balado",
+      "name": "Nasi Ayam Balado",
+      "categoryId": "cat-nasi-box",
+      "description": "Ayam goreng bumbu balado merah pedas gurih dengan nasi putih pulen, tumis sayuran segar, dan pelengkap.",
+      "price": 27000,
+      "priceUnit": "per_box",
+      "minimumQty": 20,
+      "availability": "available",
+      "imagePath": "/images/menu/Ayam_Balado.png",
+      "imageAlt": "Nasi Ayam Balado pedas gurih dalam sajian catering",
+      "tags": [
+        "Nasi Box",
+        "Pedas",
+        "Nusantara"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "daily",
+        "private-family"
+      ],
+      "servingNotes": "Level kepedasan dapat disesuaikan saat diskusi bersama admin.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 20
+    },
+    {
+      "id": "menu-ayam-geprek",
+      "slug": "nasi-ayam-geprek",
+      "name": "Nasi Ayam Geprek",
+      "categoryId": "cat-nasi-box",
+      "description": "Ayam crispy geprek dengan sambal bawang segar, nasi hangat, lalapan timun, dan tahu tempe goreng.",
+      "price": 25000,
+      "priceUnit": "per_box",
+      "minimumQty": 20,
+      "availability": "available",
+      "imagePath": "/images/menu/Ayam_geprek.png",
+      "imageAlt": "Nasi Ayam Geprek sambal bawang renyah",
+      "tags": [
+        "Nasi Box",
+        "Favorit",
+        "Hemat"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "daily",
+        "private-family"
+      ],
+      "servingNotes": "Sambal dapat dipisah agar aman untuk semua tamu.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 21
+    },
+    {
+      "id": "menu-ayam-kecap",
+      "slug": "nasi-ayam-kecap",
+      "name": "Nasi Ayam Kecap",
+      "categoryId": "cat-nasi-box",
+      "description": "Ayam masak kecap manis gurih dengan bawang bombay dan rempah lembut, cocok untuk anak-anak maupun dewasa.",
+      "price": 25000,
+      "priceUnit": "per_box",
+      "minimumQty": 20,
+      "availability": "available",
+      "imagePath": "/images/menu/Ayam_Kecap.png",
+      "imageAlt": "Nasi Ayam Kecap manis gurih dengan nasi hangat",
+      "tags": [
+        "Nasi Box",
+        "Tidak Pedas",
+        "Harian"
+      ],
+      "serviceTypes": [
+        "daily",
+        "corporate",
+        "private-family"
+      ],
+      "servingNotes": "Pilihan aman dan ramah untuk segala usia.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 22
+    },
+    {
+      "id": "menu-ayam-kremes",
+      "slug": "nasi-ayam-kremes",
+      "name": "Nasi Ayam Kremes",
+      "categoryId": "cat-nasi-box",
+      "description": "Ayam ungkep goreng empuk bertabur kremesan renyah gurih, lengkap dengan nasi putih, lalapan segar, dan sambal.",
+      "price": 28000,
+      "priceUnit": "per_box",
+      "minimumQty": 20,
+      "availability": "available",
+      "imagePath": "/images/menu/Ayam_Kremes.png",
+      "imageAlt": "Nasi Ayam Kremes renyah dengan sambal dan lalapan",
+      "tags": [
+        "Nasi Box",
+        "Favorit",
+        "Nusantara"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "daily",
+        "private-family"
+      ],
+      "servingNotes": "Kremesan dikemas terpisah supaya tetap renyah.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 23
+    },
+    {
+      "id": "menu-bebek-goreng",
+      "slug": "nasi-bebek-goreng-sambal",
+      "name": "Nasi Bebek Goreng Sambal",
+      "categoryId": "cat-nasi-box",
+      "description": "Bebek ungkep rempah digoreng renyah tanpa amis, disajikan bersama nasi hangat, lalapan segar, dan sambal khas.",
+      "price": 38000,
+      "priceUnit": "per_box",
+      "minimumQty": 20,
+      "availability": "available",
+      "imagePath": "/images/menu/Bebek_Goreng.png",
+      "imageAlt": "Nasi Bebek Goreng empuk dengan sambal dan lalapan",
+      "tags": [
+        "Nasi Box",
+        "Premium",
+        "Nusantara"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "private-family"
+      ],
+      "servingNotes": "Tersedia pilihan sambal merah atau sambal ijo.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 24
+    },
+    {
+      "id": "menu-cumi",
+      "slug": "cumi-saus-padang",
+      "name": "Cumi Saus Padang",
+      "categoryId": "cat-prasmanan",
+      "description": "Cumi segar empuk dimasak dengan saus Padang kaya rempah pedas manis yang menggugah selera untuk sajian prasmanan.",
+      "price": 58000,
+      "priceUnit": "per_pax",
+      "minimumQty": 25,
+      "availability": "available",
+      "imagePath": "/images/menu/Cumi.png",
+      "imageAlt": "Cumi Saus Padang segar untuk hidangan prasmanan",
+      "tags": [
+        "Seafood",
+        "Prasmanan",
+        "Nusantara"
+      ],
+      "serviceTypes": [
+        "wedding",
+        "corporate",
+        "private-family"
+      ],
+      "servingNotes": "Tingkat kepedasan dapat disesuaikan saat pemesanan.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 25
+    },
+    {
+      "id": "menu-ikan-bakar",
+      "slug": "ikan-bakar-kecap-rempah",
+      "name": "Ikan Bakar Kecap Rempah",
+      "categoryId": "cat-prasmanan",
+      "description": "Ikan segar dibumbui rempah dan kecap lalu dibakar harum, disajikan dengan sambal kecap dan lalapan segar.",
+      "price": 52000,
+      "priceUnit": "per_pax",
+      "minimumQty": 25,
+      "availability": "available",
+      "imagePath": "/images/menu/Ikan_Bakar.png",
+      "imageAlt": "Ikan Bakar Kecap Rempah dengan sambal dan lalapan",
+      "tags": [
+        "Seafood",
+        "Prasmanan",
+        "Nusantara"
+      ],
+      "serviceTypes": [
+        "wedding",
+        "private-family",
+        "corporate"
+      ],
+      "servingNotes": "Cocok dipadukan dengan nasi liwet atau nasi putih hangat.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 26
+    },
+    {
+      "id": "menu-ikan-gurame",
+      "slug": "gurame-goreng-asam-manis",
+      "name": "Gurame Goreng Asam Manis",
+      "categoryId": "cat-prasmanan",
+      "description": "Ikan gurame goreng renyah disiram saus asam manis segar berisi nanas, wortel, dan paprika.",
+      "price": 62000,
+      "priceUnit": "per_pax",
+      "minimumQty": 25,
+      "availability": "available",
+      "imagePath": "/images/menu/Ikan_Gurame.png",
+      "imageAlt": "Gurame Goreng Asam Manis untuk sajian keluarga dan resepsi",
+      "tags": [
+        "Seafood",
+        "Prasmanan",
+        "Favorit Acara"
+      ],
+      "serviceTypes": [
+        "wedding",
+        "private-family",
+        "corporate"
+      ],
+      "servingNotes": "Saus dikemas terpisah hingga saat penyajian agar tetap renyah.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 27
+    },
+    {
+      "id": "menu-nasi-ayam-suwir",
+      "slug": "nasi-ayam-suwir-rempah",
+      "name": "Nasi Ayam Suwir Rempah",
+      "categoryId": "cat-nasi-box",
+      "description": "Nasi pulen hangat dengan ayam suwir bumbu rempah Bali/Nusantara, telur pindang, orek tempe, dan sambal.",
+      "price": 26000,
+      "priceUnit": "per_box",
+      "minimumQty": 20,
+      "availability": "available",
+      "imagePath": "/images/menu/Nasi_Ayam_Suwir.png",
+      "imageAlt": "Nasi Ayam Suwir Rempah lengkap dengan lauk pendamping",
+      "tags": [
+        "Nasi Box",
+        "Harian",
+        "Nusantara"
+      ],
+      "serviceTypes": [
+        "daily",
+        "corporate",
+        "private-family"
+      ],
+      "servingNotes": "Tersedia varian pedas sedang maupun tidak pedas.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 28
+    },
+    {
+      "id": "menu-nasi-kebuli",
+      "slug": "nasi-kebuli-rempah",
+      "name": "Nasi Kebuli Rempah",
+      "categoryId": "cat-prasmanan",
+      "description": "Nasi basmati aromatik dimasak bersama kapulaga, cengkeh, dan kayu manis, lengkap dengan daging/ayam berbumbu, acar segar, dan emping.",
+      "price": 55000,
+      "priceUnit": "per_pax",
+      "minimumQty": 25,
+      "availability": "available",
+      "imagePath": "/images/menu/Nasi_Kebuli.png",
+      "imageAlt": "Nasi Kebuli Rempah aromatik untuk syukuran dan jamuan besar",
+      "tags": [
+        "Signature",
+        "Prasmanan",
+        "Aqiqah"
+      ],
+      "serviceTypes": [
+        "private-family",
+        "wedding",
+        "corporate"
+      ],
+      "servingNotes": "Tersedia pilihan nampan family-style maupun porsi box.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 29
+    },
+    {
+      "id": "menu-nasi-kuning",
+      "slug": "nasi-kuning-komplit",
+      "name": "Nasi Kuning Komplit",
+      "categoryId": "cat-prasmanan",
+      "description": "Nasi kuning santan gurih dilengkapi ayam goreng/suwir, telur iris, perkedel, kering tempe, serundeng, dan sambal.",
+      "price": 35000,
+      "priceUnit": "per_pax",
+      "minimumQty": 25,
+      "availability": "available",
+      "imagePath": "/images/menu/Nasi_Kuning.png",
+      "imageAlt": "Nasi Kuning Komplit dengan lauk tradisional lengkap",
+      "tags": [
+        "Syukuran",
+        "Nusantara",
+        "Tumpeng"
+      ],
+      "serviceTypes": [
+        "private-family",
+        "corporate",
+        "daily"
+      ],
+      "servingNotes": "Dapat dipesan dalam format tumpeng atau porsi box.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 30
+    },
+    {
+      "id": "menu-opor-ayam",
+      "slug": "opor-ayam-santan-rempah",
+      "name": "Opor Ayam Santan Rempah",
+      "categoryId": "cat-prasmanan",
+      "description": "Potongan ayam empuk berkuah santan gurih harum serai, lengkuas, dan daun salam, ditaburi bawang goreng renyah.",
+      "price": 45000,
+      "priceUnit": "per_pax",
+      "minimumQty": 25,
+      "availability": "available",
+      "imagePath": "/images/menu/Opor_Ayam.png",
+      "imageAlt": "Opor Ayam Santan Rempah hangat dengan taburan bawang goreng",
+      "tags": [
+        "Nusantara",
+        "Prasmanan",
+        "Keluarga"
+      ],
+      "serviceTypes": [
+        "private-family",
+        "wedding",
+        "daily"
+      ],
+      "servingNotes": "Nikmat dipadukan bersama nasi putih, lontong, atau ketupat.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 31
+    },
+    {
+      "id": "menu-pecel-lele",
+      "slug": "pecel-lele-sambal-terasi",
+      "name": "Pecel Lele Sambal Terasi",
+      "categoryId": "cat-nasi-box",
+      "description": "Lele goreng garing berbumbu kuning gurih dengan nasi putih hangat, lalapan segar, dan sambal terasi tomat.",
+      "price": 23000,
+      "priceUnit": "per_box",
+      "minimumQty": 20,
+      "availability": "available",
+      "imagePath": "/images/menu/Pecel_Lele.png",
+      "imageAlt": "Pecel Lele Sambal Terasi dengan nasi hangat dan lalapan",
+      "tags": [
+        "Nasi Box",
+        "Hemat",
+        "Harian"
+      ],
+      "serviceTypes": [
+        "daily",
+        "corporate",
+        "private-family"
+      ],
+      "servingNotes": "Tersedia untuk makan siang rutin maupun acara santai.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 32
+    },
+    {
+      "id": "menu-bolu-kukus",
+      "slug": "bolu-kukus-lembut",
+      "name": "Bolu Kukus Lembut",
+      "categoryId": "cat-snack",
+      "description": "Kue bolu kukus mekar bertekstur lembut dengan rasa manis pas untuk pelengkap snack box maupun coffee break.",
+      "price": 5500,
+      "priceUnit": "per_item",
+      "minimumQty": 30,
+      "availability": "available",
+      "imagePath": "/images/menu/Bolu_Kukus.png",
+      "imageAlt": "Bolu Kukus Lembut mekar untuk snack box",
+      "tags": [
+        "Snack Box",
+        "Kue Basah",
+        "Satuan"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "private-family",
+        "daily"
+      ],
+      "servingNotes": "Dapat digabungkan dengan varian jajanan pasar lain dalam snack box.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 33
+    },
+    {
+      "id": "menu-brownies-fudge",
+      "slug": "brownies-fudge-cokelat",
+      "name": "Brownies Fudge Cokelat",
+      "categoryId": "cat-dessert",
+      "description": "Potongan brownies cokelat pekat dengan permukaan shiny crust dan tekstur lembut lembap di bagian dalam.",
+      "price": 7500,
+      "priceUnit": "per_item",
+      "minimumQty": 25,
+      "availability": "available",
+      "imagePath": "/images/menu/Brownies_Fudge.png",
+      "imageAlt": "Brownies Fudge Cokelat pekat untuk dessert dan snack box",
+      "tags": [
+        "Dessert",
+        "Snack Box",
+        "Satuan"
+      ],
+      "serviceTypes": [
+        "wedding",
+        "corporate",
+        "private-family"
+      ],
+      "servingNotes": "Tersedia dalam potongan box maupun display meja dessert.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 34
+    },
+    {
+      "id": "menu-kroket-ayam",
+      "slug": "kroket-ayam-ragout",
+      "name": "Kroket Ayam Ragout",
+      "categoryId": "cat-snack",
+      "description": "Kroket kentang lembut berisi ragout ayam wortel gurih yang dibalut tepung panir keemasan renyah.",
+      "price": 6500,
+      "priceUnit": "per_item",
+      "minimumQty": 30,
+      "availability": "available",
+      "imagePath": "/images/menu/Kroket_Ayam.png",
+      "imageAlt": "Kroket Ayam Ragout renyah keemasan",
+      "tags": [
+        "Snack Box",
+        "Gurih",
+        "Coffee Break"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "private-family",
+        "daily"
+      ],
+      "servingNotes": "Cocok disajikan bersama cabai rawit atau saus sambal.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 35
+    },
+    {
+      "id": "menu-lapis-legit",
+      "slug": "lapis-legit-premium",
+      "name": "Lapis Legit Premium",
+      "categoryId": "cat-dessert",
+      "description": "Kue lapis klasik beraroma mentega dan rempah lembut yang dipanggang berlapis-lapis untuk jamuan spesial.",
+      "price": 8500,
+      "priceUnit": "per_item",
+      "minimumQty": 25,
+      "availability": "available",
+      "imagePath": "/images/menu/Lapis_Legit.png",
+      "imageAlt": "Potongan Lapis Legit Premium untuk dessert table",
+      "tags": [
+        "Dessert",
+        "Premium",
+        "Wedding"
+      ],
+      "serviceTypes": [
+        "wedding",
+        "private-family",
+        "corporate"
+      ],
+      "servingNotes": "Tersedia untuk isian snack box premium maupun kue tampah.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 36
+    },
+    {
+      "id": "menu-lemper-ayam",
+      "slug": "lemper-ayam-daun-pisang",
+      "name": "Lemper Ayam Daun Pisang",
+      "categoryId": "cat-snack",
+      "description": "Ketan pulen gurih santan diisi suwiran ayam bumbu manis gurih, dibungkus rapi menggunakan daun pisang.",
+      "price": 6000,
+      "priceUnit": "per_item",
+      "minimumQty": 30,
+      "availability": "available",
+      "imagePath": "/images/menu/Lemper Ayam.jpeg",
+      "imageAlt": "Lemper Ayam dibungkus daun pisang untuk snack box tradisional",
+      "tags": [
+        "Snack Box",
+        "Tradisional",
+        "Gurih"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "private-family",
+        "wedding"
+      ],
+      "servingNotes": "Salah satu jajanan pasar paling favorit untuk acara kantor & keluarga.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 37
+    },
+    {
+      "id": "menu-nagasari",
+      "slug": "nagasari-pisang-tradisional",
+      "name": "Nagasari Pisang Tradisional",
+      "categoryId": "cat-snack",
+      "description": "Kue basah tepung beras santan lembut berisi pisang manis alami yang dikukus harum dalam daun pisang.",
+      "price": 5500,
+      "priceUnit": "per_item",
+      "minimumQty": 30,
+      "availability": "available",
+      "imagePath": "/images/menu/Nagasari.png",
+      "imageAlt": "Nagasari Pisang tradisional dalam balutan daun pisang",
+      "tags": [
+        "Snack Box",
+        "Tradisional",
+        "Manis"
+      ],
+      "serviceTypes": [
+        "private-family",
+        "corporate",
+        "daily"
+      ],
+      "servingNotes": "Cocok untuk pengajian, arisan, dan kue tampah tradisional.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 38
+    },
+    {
+      "id": "menu-onde-onde",
+      "slug": "onde-onde-wijen-kacang-hijau",
+      "name": "Onde-Onde Wijen Kacang Hijau",
+      "categoryId": "cat-snack",
+      "description": "Bola ketan bertabur wijen renyah dengan isian pasta kacang hijau halus yang manis dan lembut.",
+      "price": 5500,
+      "priceUnit": "per_item",
+      "minimumQty": 30,
+      "availability": "available",
+      "imagePath": "/images/menu/Onde_Onde.png",
+      "imageAlt": "Onde-Onde wijen berisi kacang hijau lembut",
+      "tags": [
+        "Snack Box",
+        "Tradisional",
+        "Satuan"
+      ],
+      "serviceTypes": [
+        "private-family",
+        "corporate",
+        "daily"
+      ],
+      "servingNotes": "Digoreng segar menjelang waktu pengantaran.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 39
+    },
+    {
+      "id": "menu-pastel-ayam",
+      "slug": "pastel-ayam-sayur-renyah",
+      "name": "Pastel Ayam Sayur Renyah",
+      "categoryId": "cat-snack",
+      "description": "Kulit pastel renyah tipis berisi tumisan ayam, wortel, kentang, bihun, dan telur yang gurih.",
+      "price": 6500,
+      "priceUnit": "per_item",
+      "minimumQty": 30,
+      "availability": "available",
+      "imagePath": "/images/menu/Pastel_Ayam.jpeg",
+      "imageAlt": "Pastel Ayam Sayur renyah untuk snack box rapat",
+      "tags": [
+        "Snack Box",
+        "Gurih",
+        "Favorit"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "private-family",
+        "daily"
+      ],
+      "servingNotes": "Dilengkapi cabai rawit hijau segar.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 40
+    },
+    {
+      "id": "menu-risoles",
+      "slug": "risoles-ragout-gurih",
+      "name": "Risoles Ragout Gurih",
+      "categoryId": "cat-snack",
+      "description": "Risoles lembut berbalut tepung roti renyah dengan isian ragout ayam creamy dan sayuran segar.",
+      "price": 6500,
+      "priceUnit": "per_item",
+      "minimumQty": 30,
+      "availability": "available",
+      "imagePath": "/images/menu/Risoles.png",
+      "imageAlt": "Risoles Ragout gurih renyah untuk coffee break",
+      "tags": [
+        "Snack Box",
+        "Coffee Break",
+        "Gurih"
+      ],
+      "serviceTypes": [
+        "corporate",
+        "private-family",
+        "wedding"
+      ],
+      "servingNotes": "Tersedia varian mayo bila diminta saat konsultasi.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 41
+    },
+    {
+      "id": "menu-soes-vanilla",
+      "slug": "soes-vla-vanilla",
+      "name": "Soes Vla Vanilla",
+      "categoryId": "cat-dessert",
+      "description": "Kue soes ringan dan harum dengan isian vla vanilla lembut yang tidak terlalu manis.",
+      "price": 6500,
+      "priceUnit": "per_item",
+      "minimumQty": 30,
+      "availability": "available",
+      "imagePath": "/images/menu/Soes_Vanilla.png",
+      "imageAlt": "Soes Vla Vanilla lembut untuk snack box dan dessert",
+      "tags": [
+        "Dessert",
+        "Snack Box",
+        "Manis"
+      ],
+      "serviceTypes": [
+        "wedding",
+        "corporate",
+        "private-family"
+      ],
+      "servingNotes": "Disimpan sejuk sebelum pengiriman agar vla tetap segar.",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 42
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg-nasibox-hemat",
+      "slug": "paket-nasi-box-hemat",
+      "name": "Paket Nasi Box Hemat",
+      "serviceType": "daily",
+      "description": "Solusi praktis dan bersahabat untuk konsumsi rapat rutin, pengajian, atau kegiatan sosial dengan porsi pas dan higienis.",
+      "price": 22000,
+      "priceUnit": "per_box",
+      "minGuests": 20,
+      "includedServices": [
+        "Nasi putih + 1 lauk utama + 1 lauk pendamping",
+        "Sayur tumis, sambal & kerupuk",
+        "Kemasan kotak bersih & alat makan"
+      ],
+      "limitations": "Data harga demo — dapat diubah di Admin. Ongkir dihitung sesuai lokasi.",
+      "imagePath": "/images/packages/daily-signature.jpg",
+      "imageAlt": "Paket Nasi Box Hemat untuk acara rutin dan sosial",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "pkg-nasibox-favorit",
+      "slug": "paket-nasi-box-favorit",
+      "name": "Paket Nasi Box Favorit",
+      "serviceType": "corporate",
+      "description": "Pilihan paling seimbang untuk meeting kantor, training, maupun syukuran dengan varian ayam bakar, ayam mentega, atau semur.",
+      "price": 28000,
+      "priceUnit": "per_box",
+      "minGuests": 20,
+      "includedServices": [
+        "Nasi putih + lauk utama pilihan favorit",
+        "1 lauk pendamping + sayuran segar",
+        "Sambal, lalapan/acar & air mineral"
+      ],
+      "limitations": "Minimal 20 box per varian menu. Jadwal dikonfirmasi admin.",
+      "imagePath": "/images/menu/bento-nusantara.jpg",
+      "imageAlt": "Paket Nasi Box Favorit untuk seminar dan meeting kantor",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "pkg-nasibox-lengkap",
+      "slug": "paket-nasi-box-lengkap",
+      "name": "Paket Nasi Box Lengkap",
+      "serviceType": "corporate",
+      "description": "Kombinasi lauk utama ikan/ayam/sate, pelengkap lebih beragam, plus tambahan buah potong segar untuk acara seharian.",
+      "price": 35000,
+      "priceUnit": "per_box",
+      "minGuests": 20,
+      "includedServices": [
+        "Nasi harum + protein utama pilihan",
+        "2 lauk pendamping + sayuran tumis",
+        "Sambal, kerupuk, buah potong & air mineral"
+      ],
+      "limitations": "Pemesanan disarankan minimal H-3 sebelum acara.",
+      "imagePath": "/images/menu/salmon-sambal-matah.jpg",
+      "imageAlt": "Paket Nasi Box Lengkap dengan buah segar",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "pkg-nasibox-premium",
+      "slug": "paket-nasi-box-premium",
+      "name": "Paket Nasi Box Premium",
+      "serviceType": "corporate",
+      "description": "Sajian eksklusif dalam kotak presentasi premium untuk rapat direksi, tamu VIP, atau jamuan khusus perusahaan.",
+      "price": 43000,
+      "priceUnit": "per_box",
+      "minGuests": 20,
+      "includedServices": [
+        "Pilihan lauk utama premium (Rendang / Salmon / Ayam Signature)",
+        "Lauk pendamping lengkap & sayuran segar",
+        "Dessert mini, buah potong & kemasan eksklusif"
+      ],
+      "limitations": "Slot terbatas setiap hari; konfirmasi ketersediaan melalui admin.",
+      "imagePath": "/images/menu/rendang-wagyu.jpg",
+      "imageAlt": "Paket Nasi Box Premium untuk tamu eksekutif",
+      "isFeatured": false,
+      "isActive": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "pkg-executive-corporate",
+      "slug": "paket-executive-corporate-day",
+      "name": "Paket Executive Corporate Full-Day",
+      "serviceType": "corporate",
+      "description": "Kombinasi coffee break artisan dan makan siang bento/prasmanan untuk kelancaran rapat direksi, seminar, maupun workshop.",
+      "price": 85000,
+      "priceUnit": "per_pax",
+      "minGuests": 25,
+      "includedServices": [
+        "1× Snack Box Artisan (pagi/sore)",
+        "1× Bento Box Nusantara makan siang",
+        "Kemasan higienis siap distribusi & tepat waktu"
+      ],
+      "limitations": "Pemesanan tambahan di hari yang sama tergantung kapasitas dapur.",
+      "imagePath": "/images/packages/executive-corporate.jpg",
+      "imageAlt": "Paket Executive Corporate Full-Day dengan snack box artisan dan coffee break",
+      "isFeatured": true,
+      "isActive": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "pkg-intimate-heritage",
+      "slug": "paket-intimate-family-heritage",
+      "name": "Paket Intimate & Family Heritage",
+      "serviceType": "private-family",
+      "description": "Dirancang hangat untuk syukuran, lamaran, arisan, maupun ulang tahun keluarga di rumah atau vila privat.",
+      "price": 115000,
+      "priceUnit": "per_pax",
+      "minGuests": 40,
+      "includedServices": [
+        "Sajian prasmanan hangat atau family-style",
+        "Peralatan saji estetik siap hidang",
+        "Pendampingan penataan meja utama"
+      ],
+      "limitations": "Tambahan meja/kursi tamu dan tenda disediakan oleh pihak acara.",
+      "imagePath": "/images/packages/intimate-heritage.jpg",
+      "imageAlt": "Paket Intimate & Family Heritage dengan hidangan Rendang Wagyu dan lauk tradisional",
+      "isFeatured": true,
+      "isActive": true,
+      "sortOrder": 6
+    },
+    {
+      "id": "pkg-wedding-royal",
+      "slug": "paket-wedding-editorial-royal",
+      "name": "Paket Wedding Editorial Royal",
+      "serviceType": "wedding",
+      "description": "Paket prasmanan utama lengkap dengan pilihan menu signature Nusantara, stall sate, penataan meja elegan, dan layanan pramusaji.",
+      "price": 165000,
+      "priceUnit": "per_pax",
+      "minGuests": 100,
+      "includedServices": [
+        "Linen meja prasmanan & centerpiece minimalis",
+        "Peralatan makan keramik & chafing dish kuningan",
+        "Tim pramusaji berseragam rapi di lokasi",
+        "Sesi konsultasi & penyusunan urutan penyajian"
+      ],
+      "limitations": "Biaya pengiriman luar kota dan dekorasi bunga kustom dihitung terpisah.",
+      "imagePath": "/images/packages/wedding-royal.jpg",
+      "imageAlt": "Paket Wedding Editorial Royal dengan penataan buffet bernuansa champagne gold",
+      "isFeatured": true,
+      "isActive": true,
+      "sortOrder": 7
+    }
+  ],
+  "packageItems": [
+    {
+      "id": "pi-nb3",
+      "packageId": "pkg-nasibox-favorit",
+      "menuItemId": "menu-ayam-bakar",
+      "quantity": 1,
+      "labelOverride": "Nasi Ayam Bakar Rempah",
+      "isOptional": true
+    },
+    {
+      "id": "pi-nb5",
+      "packageId": "pkg-nasibox-lengkap",
+      "menuItemId": "menu-nasi-sate-ayam",
+      "quantity": 1,
+      "labelOverride": "Nasi Sate Ayam Nusantara",
+      "isOptional": true
+    },
+    {
+      "id": "pi-1",
+      "packageId": "pkg-wedding-royal",
+      "menuItemId": "menu-nasi-liwet",
+      "quantity": 1,
+      "labelOverride": "Nasi Liwet Komplit Royal",
+      "isOptional": false
+    },
+    {
+      "id": "pi-2",
+      "packageId": "pkg-wedding-royal",
+      "menuItemId": "menu-rendang-wagyu",
+      "quantity": 1,
+      "labelOverride": "Rendang",
+      "isOptional": false
+    },
+    {
+      "id": "pi-5",
+      "packageId": "pkg-intimate-heritage",
+      "menuItemId": "menu-nasi-liwet",
+      "quantity": 1,
+      "labelOverride": "Nasi Liwet Komplit Royal",
+      "isOptional": false
+    },
+    {
+      "id": "pi-6",
+      "packageId": "pkg-intimate-heritage",
+      "menuItemId": "menu-rendang-wagyu",
+      "quantity": 1,
+      "labelOverride": "Rendang",
+      "isOptional": false
+    },
+    {
+      "id": "pi-7",
+      "packageId": "pkg-intimate-heritage",
+      "menuItemId": "menu-snack-artisan",
+      "quantity": 1,
+      "labelOverride": "Kue Tampah & Snack Box Artisan",
+      "isOptional": true
+    },
+    {
+      "id": "pi-8",
+      "packageId": "pkg-executive-corporate",
+      "menuItemId": "menu-bento-nusantara",
+      "quantity": 1,
+      "labelOverride": "Bento Box Nusantara",
+      "isOptional": false
+    },
+    {
+      "id": "pi-9",
+      "packageId": "pkg-executive-corporate",
+      "menuItemId": "menu-snack-artisan",
+      "quantity": 1,
+      "labelOverride": "Kue Tampah & Snack Box Artisan",
+      "isOptional": false
+    }
+  ],
+  "serviceAreas": [
+    {
+      "id": "area-jaksel",
+      "region": "Jakarta Selatan (Area Demo)",
+      "deliveryFee": 150000,
+      "minOrder": 1000000,
+      "conditions": "Data contoh — dapat diubah admin. Pengiriman menggunakan armada tertutup.",
+      "isActive": true
+    },
+    {
+      "id": "area-jakpus",
+      "region": "Jakarta Pusat & Barat (Area Demo)",
+      "deliveryFee": 200000,
+      "minOrder": 1500000,
+      "conditions": "Data contoh — jadwal kedatangan disesuaikan kondisi lalu lintas.",
+      "isActive": true
+    },
+    {
+      "id": "area-bodetabek",
+      "region": "Depok, Tangerang & Bekasi (Area Demo)",
+      "deliveryFee": null,
+      "minOrder": 2500000,
+      "conditions": "Biaya kirim dikonfirmasi oleh admin sesuai jarak lokasi acara.",
+      "isActive": true
+    },
+    {
+      "id": "area-luar",
+      "region": "Luar Jabodetabek / Acara Besar",
+      "deliveryFee": null,
+      "minOrder": null,
+      "conditions": "Konsultasikan kebutuhan logistik dan tim lapangan bersama admin.",
+      "isActive": true
+    }
+  ],
+  "gallery": [],
+  "testimonials": [
+    {
+      "id": "testi-1",
+      "displayName": "Ibu Nadia & Bapak Raka (Contoh Demo)",
+      "eventType": "Intimate Wedding",
+      "reviewText": "Ini adalah teks testimoni contoh untuk kebutuhan demo presentasi klien. Nantinya dapat diganti dengan ulasan asli pelanggan setelah mendapat izin publikasi.",
+      "rating": 5,
+      "source": "Placeholder Demo",
+      "permissionConfirmed": true,
+      "isPublished": true,
+      "isDemoData": true
+    },
+    {
+      "id": "testi-2",
+      "displayName": "Tim HRD — Perusahaan Contoh (Demo)",
+      "eventType": "Corporate Seminar",
+      "reviewText": "Pengiriman bento dan snack box rapi serta tepat waktu. Contoh ulasan ini dapat langsung diubah atau disembunyikan melalui menu Konten di Dashboard Admin.",
+      "rating": 5,
+      "source": "Placeholder Demo",
+      "permissionConfirmed": true,
+      "isPublished": true,
+      "isDemoData": true
+    },
+    {
+      "id": "testi-3",
+      "displayName": "Keluarga Besar Santoso (Contoh Demo)",
+      "eventType": "Syukuran Keluarga",
+      "reviewText": "Tamu menyukai sajian nasi liwet dan rendang yang hangat. Seluruh testimoni dapat dikelola dengan status izin klien di Dashboard Admin.",
+      "rating": 5,
+      "source": "Placeholder Demo",
+      "permissionConfirmed": true,
+      "isPublished": true,
+      "isDemoData": true
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Bagaimana cara memesan catering di sini?",
+      "answer": "Sangat mudah! Anda cukup pilih menu atau paket yang diinginkan, lalu masukkan ke daftar Inquiry (atau hitung dulu di Kalkulator Catering). Setelah mengisi tanggal, lokasi, dan jumlah tamu, klik kirim atau lanjut chat WhatsApp. Tim kami akan membalas untuk memastikan jadwal dan total biaya resminya.",
+      "category": "Pemesanan",
+      "sortOrder": 1,
+      "isPublished": true
+    },
+    {
+      "id": "faq-2",
+      "question": "Berapa minimal pemesanan yang dilayani?",
+      "answer": "Untuk nasi box dan snack box mulai dari 20 box (bento harian tertentu mulai 15 box). Untuk prasmanan acara keluarga mulai sekitar 30–40 orang, dan paket pernikahan mulai 100 orang. Kalau jumlah tamu Anda berbeda, silakan chat kami dulu agar bisa dicarikan pilihan yang pas.",
+      "category": "Pemesanan",
+      "sortOrder": 2,
+      "isPublished": true
+    },
+    {
+      "id": "faq-3",
+      "question": "Pesan sebaiknya berapa hari sebelum acara?",
+      "answer": "Untuk nasi box, snack box, atau makan siang kantor sebaiknya pesan 2–3 hari sebelumnya. Untuk acara keluarga besar, rapat penting, atau pernikahan, sebaiknya minimal 2 minggu sampai 1 bulan sebelum hari acara supaya jadwal dan bahan bisa kami siapkan dengan tenang.",
+      "category": "Pemesanan",
+      "sortOrder": 3,
+      "isPublished": true
+    },
+    {
+      "id": "faq-4",
+      "question": "Apakah harga sudah termasuk ongkos kirim?",
+      "answer": "Belum termasuk ongkos kirim. Biaya pengantaran disesuaikan dengan jarak lokasi acara dari dapur kami dan akan diinfokan secara jelas oleh admin sebelum Anda setuju memesan. Anda juga bisa melihat cakupan wilayah di halaman Area Layanan.",
+      "category": "Pembayaran & Pengiriman",
+      "sortOrder": 4,
+      "isPublished": true
+    },
+    {
+      "id": "faq-5",
+      "question": "Bagaimana sistem pembayarannya, apakah perlu DP?",
+      "answer": "Ya, pesanan baru dianggap resmi terjadwal setelah kami mengonfirmasi ketersediaan tanggal dan menerima uang muka (DP) sesuai kesepakatan. Sisa pelunasan dibayarkan sebelum hari acara. Detail rekening dan nominal DP akan dikirim admin bersama penawaran resmi.",
+      "category": "Pembayaran & Pengiriman",
+      "sortOrder": 5,
+      "isPublished": true
+    },
+    {
+      "id": "faq-6",
+      "question": "Apakah bisa ganti menu atau request tidak pedas?",
+      "answer": "Bisa! Jika ada tamu yang tidak makan pedas, punya alergi tertentu (misalnya udang/kacang), atau ingin mengganti salah satu lauk di paket, tulis saja di kolom catatan saat mengirim pesanan. Tim kami akan membantu menyesuaikan dengan senang hati.",
+      "category": "Menu & Acara",
+      "sortOrder": 6,
+      "isPublished": true
+    },
+    {
+      "id": "faq-7",
+      "question": "Apakah nasi box dan prasmanan sudah termasuk alat makan?",
+      "answer": "Untuk nasi box sudah termasuk sendok dan tisu bersih di dalam kemasan. Untuk paket prasmanan sudah termasuk wadah penghangat, peralatan makan, serta meja/taplak penyajian sesuai isi paket yang Anda pilih.",
+      "category": "Menu & Acara",
+      "sortOrder": 7,
+      "isPublished": true
+    },
+    {
+      "id": "faq-8",
+      "question": "Acara apa saja yang biasa dilayani?",
+      "answer": "Kami melayani berbagai kebutuhan: pernikahan (akad & resepsi), acara kantor (rapat, seminar, gathering, makan siang karyawan), acara keluarga (pengajian, arisan, syukuran, ulang tahun, aqiqah), hingga pesanan harian.",
+      "category": "Menu & Acara",
+      "sortOrder": 8,
+      "isPublished": true
+    },
+    {
+      "id": "faq-9",
+      "question": "Apakah bisa revisi jumlah porsi atau ubah jadwal?",
+      "answer": "Bisa selama bahan belum mulai diproduksi. Silakan hubungi tim admin via WhatsApp sesegera mungkin agar kami bisa bantu menyesuaikan jumlah tamu atau mengecek ketersediaan tanggal baru.",
+      "category": "Pembayaran & Pengiriman",
+      "sortOrder": 9,
+      "isPublished": true
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "INQ-MY3ZBONH-77JMNV",
+      "customerName": "nadia",
+      "phone": "085880207045",
+      "email": "",
+      "eventType": "wedding",
+      "eventDate": "2027-01-31",
+      "location": "Kemang jaksel",
+      "guestCount": 20,
+      "notes": "",
+      "status": "NEW",
+      "internalNotes": "",
+      "subtotalEstimate": 440000,
+      "serviceChargeEstimate": 0,
+      "taxEstimate": 0,
+      "estimateTotal": 440000,
+      "hasUnpricedItems": false,
+      "deliveryFeeStatus": "to_be_confirmed",
+      "sourcePage": "/inquiry",
+      "createdAt": "2026-12-26T05:28:59.789Z",
+      "updatedAt": "2026-12-26T05:28:59.789Z",
+      "items": [
+        {
+          "refType": "package",
+          "refId": "pkg-nasibox-hemat",
+          "refNameSnapshot": "Paket Nasi Box Hemat",
+          "qty": 20,
+          "unitPriceSnapshot": 22000,
+          "priceUnitSnapshot": "per_box",
+          "lineTotal": 440000,
+          "id": "INQI-MY3ZBONH-01VYHE",
+          "inquiryId": "INQ-MY3ZBONH-77JMNV"
+        }
+      ]
+    }
+  ]
+}

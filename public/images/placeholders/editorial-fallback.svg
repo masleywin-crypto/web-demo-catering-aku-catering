@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Placeholder Foto Editorial Catering">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFE7DC" />
+      <stop offset="100%" stop-color="#E5DACB" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" />
+  <rect x="36" y="36" width="728" height="528" fill="none" stroke="#C4A477" stroke-width="1.5" stroke-opacity="0.6" />
+  <circle cx="400" cy="255" r="54" fill="none" stroke="#32251F" stroke-width="1.5" stroke-opacity="0.35" />
+  <path d="M362 272 C362 240, 438 240, 438 272 Z" fill="none" stroke="#32251F" stroke-width="2" stroke-opacity="0.5" />
+  <line x1="350" y1="278" x2="450" y2="278" stroke="#32251F" stroke-width="2" stroke-opacity="0.5" />
+  <circle cx="400" cy="242" r="5" fill="#C4A477" />
+  <text x="400" y="352" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#32251F" letter-spacing="3">DOKUMENTASI</text>
+  <text x="400" y="384" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#655C54" letter-spacing="3">FOTO AKAN SEGERA DIPERBARUI</text>
+</svg>
